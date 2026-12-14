@@ -158,6 +158,8 @@ def check_answer(answer: str, called: list[str], search_errors: list[str], expec
     """
     cited = {int(n) for n in CITATION.findall(answer)}
     # TODO(第8回 宿題・実装): 回答に書いたページが retrieved に含まれるかを確かめるルールを足そう
+    
+
     return {
         "citation": bool(cited),
         "searched": "search_materials" in called,
